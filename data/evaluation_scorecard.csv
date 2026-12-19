@@ -1,0 +1,11 @@
+Criterion,Weight (%),What 'good' looks like,Red flags,Trial test
+Coverage & history,15,"Universe, geography and history match the research need; survivorship handled",Cherry-picked universe; dead companies dropped,Count coverage vs target universe; check delisted names present
+Data quality & methodology,20,"Documented methodology, QA process, error/restatement policy, change log",Black-box estimates; silent methodology changes,Reconcile sample to filings/official sources; measure missing/duplicate rates
+Timeliness & latency,10,Update frequency and lag fit the strategy; timestamps on every record,No timestamps; batch files with unclear as-of time,Compare record timestamps vs event time during trial
+Identifiers & mapping,10,Stable IDs (CIK/ISIN/FIGI/ticker history) and mapping tables provided,Ticker-only keys; entity changes break history,Test renamed/merged entities; join to existing holdings file
+Delivery & integration,10,"API/feed/bulk options, schema docs, sandbox, versioning",Email attachments; undocumented schema changes,Ingest trial file end-to-end; time to first usable table
+Licensing & permitted use,15,"Clear rights: users, display/non-display, derived data, model training, redistribution",Ambiguous derived-data or AI-use clauses,Legal review of licence against intended use cases before signing
+"Compliance: MNPI, privacy, collection",10,"Documented consent/legal basis, collection method, MNPI controls",Panel consent unclear; scraping against ToS; MNPI risk,"Compliance questionnaire + evidence, not just vendor assurance"
+Vendor support & continuity,5,"Named support, SLA, dataset-continuity and discontinuation notice",Single-person vendor; datasets discontinued without notice,Ask churn/discontinuation history and support response times
+Commercial terms,5,"Transparent pricing drivers, trial-to-contract path, renewal caps, exit terms",Auto-renewal with short notice window; uncapped uplifts,Model total cost incl. exchange fees and user growth
+TOTAL,100,Score each criterion 1–5 during trial; weighted score = Σ(weight × score)/5.,,
